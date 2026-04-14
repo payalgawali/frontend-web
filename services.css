@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg") center/cover no-repeat ;
+  backdrop-filter: brightness(70%);
+ 
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.logo {
+  color: #ffcc00;
+  font-size: 28px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 5px 10px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.active {
+  color: #ffcc00;
+}
+
+/* Services Section */
+.services-section {
+  text-align: center;
+  padding: 60px 30px;
+  
+}
+
+.services-section h2 {
+  font-size: 45px;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 8px #000;
+}
+
+/* Service Cards */
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+ 
+}
+
+.service-box {
+  width: 320px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+ 
+}
+
+.service-box img {
+  width: 100%;
+  border-radius: 10px;
+  height: 220px;
+  object-fit: cover;
+  
+}
+
+.service-box h3 {
+  margin-top: 15px;
+  color: #ffcc00;
+}
+
+.service-box p {
+  font-size: 15px;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(255, 204, 0, 0.4);
+}

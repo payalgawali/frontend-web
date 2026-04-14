@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | FitZone Gym</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+     <header class="navbar">
+    <h1 class="logo">FitZone Gym</h1>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="register.html">Registration</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+  </header>
+  <div class="form-container">
+    <h2>Member Login</h2>
+    <form id="loginForm" action="dashboard.html">
+      <label>Email:</label>
+      <input type="email" placeholder="Email" required>
+      <label>Password:</label>
+      <input type="Password" placeholder="Password" required>
+      <button type="submit" class="btn" onclick="loginNow()">Login</button>
+      
+      
+      
+      <p>New member? <a href="register.html">Join Now</a></p>
+
+    </form>
+  </div>
+  <script>
+
+function login(){
+const email = document.getElementById("loginEmail").value.trim();
+const pass = document.getElementById("loginPassword").value.trim();
+
+
+// Email must contain @ and end with gmail.com
+if (!email.includes("@") || !email.endsWith("gmail.com")) {
+alert("Please enter a valid Gmail address (example@gmail.com)");
+return;
+}
+
+
+if (pass === "") {
+alert("Please enter your password");
+return;
+}
+
+
+alert("Login successful (demo only)");
+}
+</script>
+
+</body>
+</html>
